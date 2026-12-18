@@ -12,6 +12,6 @@
 </div>
 <br>
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Mutton9558&show_icons=true&layout=compact" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mutton9558&layout=compact&langs_count=8" height="150" alt="languages graph"  />
+  <img src="https://github-stats-extended.vercel.app/api?username=Mutton9558&theme=radical" height="150" alt="stats graph" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mutton9558&theme=radical&layout=compact&langs_count=8" height="150" alt="languages graph"  />
 </div>
