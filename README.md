@@ -7,6 +7,7 @@
     <li>Hello there 👋 I'm Shawn Huang.</li>
     <li>A Computer Science student majoring in Cybersecurity.</li>
     <li>I mostly do Full-Stack Web & Mobile app development</li>
+    <li>I have some experience in Data Science i guess</li>
   </ul>
 </div>
 <br>
